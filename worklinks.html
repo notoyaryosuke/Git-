@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>リンク集</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --text-color: #333;
+        }
+        body { font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif; background-color: var(--bg-color); color: var(--text-color); margin: 0; padding: 20px; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        header { border-bottom: 3px solid var(--primary-color); margin-bottom: 30px; padding-bottom: 10px; }
+        h1 { margin: 0; font-size: 24px; color: var(--primary-color); }
+        
+        .section-title { font-size: 18px; font-weight: bold; margin: 30px 0 15px; padding-left: 10px; border-left: 5px solid var(--primary-color); }
+        
+        /* リンクカードのスタイル */
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+        .card { background: var(--card-bg); border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-decoration: none; color: inherit; padding: 20px; text-align: center; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .card:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.15); background-color: #f0f7ff; }
+        .card-icon { font-size: 32px; margin-bottom: 10px; }
+        .card-title { font-weight: bold; font-size: 16px; }
+
+        /* お知らせエリア */
+        .news-box { background: #fff; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #ddd; }
+        .news-item { font-size: 14px; margin-bottom: 5px; }
+        .date { color: #666; margin-right: 10px; font-weight: bold; }
+
+        /* アイコン画像のサイズ設定 */
+        .card-icon-img {
+        width: 100px;      /* 好みの大きさに調整 */
+        height: 50px;
+        object-fit: contain; /* 画像の比率を崩さない */
+        margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🏢 能登屋お手製ポータルサイト</h1>
+        <h2>(NCS)業務にかかわるリンク</h2>
+    </header>
+
+
+    <!-- リンク集セクション：マニュアル系 -->
+    <div class="section-title">社内システム</div>
+    <div class="grid">
+        <!-- 編集時はここをコピー＆ペーストして増やせます -->
+        <a href="http://sp.cmsc.local/sites/CMSC-ST052/S00585/Lists/TOSMEC/Threaded.aspx?RootFolder=%2Fsites%2FCMSC-ST052%2FS00585%2FLists%2FTOSMEC%2F%E5%BE%97%E6%84%8F%E6%83%85%E5%A0%B1%E6%A4%9C%E7%B4%A2EXCEL&FolderCTID=0x0120020084E59F3C9EC8C044BBBA4886ADB7A64C" class="card">
+            <img src="image/sharepoint.png" class="card-icon-img" alt="出張申請手順">
+            <span class="card-title">得意情報検索 Excel</span>
+        </a>
+        <a href="https://canonmedicaljpn.my.salesforce.com/?ec=302&startURL=%2Fhome%2Fhome.jsp" class="card">
+            <img src="image/salesforce.png" class="card-icon-img" alt="出張旅費精算に関して">
+            <span class="card-title">salesforce</span>
+        </a>
+        <a href="http://nas1017/ctsq/vm/top.vm" class="card">
+            <img src="image/ct-square.gif" class="card-icon-img" alt="出張旅費規程">
+            <span class="card-title">CT-AQUARE</span>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

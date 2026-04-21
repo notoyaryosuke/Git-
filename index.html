@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社内ポータル - リンク集</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --text-color: #333;
+        }
+        body { font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif; background-color: var(--bg-color); color: var(--text-color); margin: 0; padding: 20px; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        header { border-bottom: 3px solid var(--primary-color); margin-bottom: 30px; padding-bottom: 10px; }
+        h1 { margin: 0; font-size: 24px; color: var(--primary-color); }
+        
+        .section-title { font-size: 18px; font-weight: bold; margin: 30px 0 15px; padding-left: 10px; border-left: 5px solid var(--primary-color); }
+        
+        /* リンクカードのスタイル */
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+        .card { background: var(--card-bg); border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-decoration: none; color: inherit; padding: 20px; text-align: center; transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .card:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.15); background-color: #f0f7ff; }
+        .card-icon { font-size: 32px; margin-bottom: 10px; }
+        .card-title { font-weight: bold; font-size: 16px; }
+
+        /* お知らせエリア */
+        .news-box { background: #fff; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #ddd; }
+        .news-item { font-size: 14px; margin-bottom: 5px; }
+        .date { color: #666; margin-right: 10px; font-weight: bold; }
+
+        /* アイコン画像のサイズ設定 */
+        .card-icon-img {
+        width: 100px;      /* 好みの大きさに調整 */
+        height: 50px;
+        object-fit: contain; /* 画像の比率を崩さない */
+        margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🏢 能登屋お手製ポータルサイト</h1>
+        <form action="https://www.google.com/search" method="get" target="_blank">
+        <input type="text" name="q" size="30" placeholder="Googleで検索">
+        <input type="submit" value="検索">
+        </form>
+    </header>
+
+    <!-- お知らせセクション（不要なら削除OK） -->
+    <!-- <div class="section-title">📢 お知らせ</div> -->
+    <!-- <div class="news-box"> -->
+        <!-- <div class="news-item"><span class="date">2024/02/24</span> 新しい旅費精算システムが導入されました。</div> -->
+        <!-- <div class="news-item"><span class="date">2024/02/20</span> 今月の全社会議はオンライン開催です。</div> -->
+    <!-- </div> -->
+
+    <!-- リンク集セクション -->
+    <div class="section-title">🏢 ホームページ</div>
+    <div class="grid">
+        <a href="http://www.internal.medical.canon/" class="card">
+            <img src="image/canon.png" class="card-icon-img" alt="社内ホームページ">
+            <span class="card-title">イントラ</span>
+        </a>
+        <a href="http://jp.medical.canon/" class="card">
+            <img src="image/canon.png" class="card-icon-img" alt="CMSCホームぺージ">
+            <span class="card-title">CMSC</span>
+        </a>
+    </div>
+    <!-- リンク集セクション：業務ツール -->
+    <div class="section-title">🛠️ 業務ツール</div>
+    <div class="grid">
+        <!-- 編集時はここをコピー＆ペーストして増やせます -->
+        <a href="https://cws.internal.medical.canon/CMSCO31/cws" class="card">
+            <img src="image/company.gif" class="card-icon-img" alt="COMPANY">
+            <span class="card-title">COMPANY</span>
+        </a>
+        <a href="http://sso.cmsc.local/fw/dfw/is-portal/is-portal/menu/portalOsiraseInit" class="card">
+            <span class="card-icon">📝</span>
+            <span class="card-title">(IS)ポータル</span>
+        </a>
+        <a href="worklinks.html" class="card">
+            <span class="card-icon">📝</span>
+            <span class="card-title">便利な社内システム・ツールはこちら</span>
+        </a>
+    </div>
+
+    <!-- C/S確認 -->
+    <div class="section-title">📚 C/S確認</div>
+    <div class="grid">
+        <a href="https://jp.medical.canon/service-support/Interoperability" class="card">
+            <img src="image/canon.png" class="card-icon-img" alt="ネットワーキング">
+            <span class="card-title">Canon C/Sページ</span>
+        </a>
+        <a href="https://www.dicomstandard.org/current" class="card">
+            <img src="image/dicom-logo.jpg" class="card-icon-img" alt="DICOM">
+            <span class="card-title">DICOM規格</span>
+        </a>
+        <a href="\\tmscsv180\30_honsha\CS確認中temp\コネクティビティ掲示板＿過去実績検索\NCS" class="card">
+            <span class="card-icon">📁</span>
+            <span class="card-title">コネクティビティ掲示板 実績検索</span>
+        </a>
+        <a href="http://sp.cmsc.local/sites/CMSC-ST113/S00959/Shared%20Documents/Forms/AllItems.aspx?csf=1&e=j4MZZm&FolderCTID=0x01200037D148FFAC47C74C8C38D553ECE2D079&id=%2Fsites%2FCMSC%2DST113%2FS00959%2FShared%20Documents%2F%E6%8E%A5%E7%B6%9A%E5%AE%9F%E7%B8%BE" class="card">
+            <span class="card-icon">📁</span>
+            <span class="card-title">salesforce 実績検索</span>
+        </a>
+    </div>
+
+    <!-- 便利 -->
+    <div class="section-title">📚 便利ツール</div>
+    <div class="grid">
+        <a href="https://aistudio.google.com/prompts/new_chat" class="card">
+            <img src="image/gemini.png" class="card-icon-img" alt="ジェミニ">
+            <span class="card-title">Gemini</span>
+        </a>
+
+    </div>
+
+    <!-- リンク集セクション：マニュアル系 -->
+    <div class="section-title">業務一般マニュアル・手順書はこちら</div>
+    <div class="grid">
+        <!-- 編集時はここをコピー＆ペーストして増やせます -->
+        <a href="links.html" class="card">
+            <span class="card-icon">📝</span>
+            <span class="card-title">リンク集</span>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
